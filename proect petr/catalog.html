@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — BookVerse</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="catalog">
+<header class="header">
+  <a class="logo" href="index.html">Book<span>Verse</span></a>
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="catalog.html">Каталог</a>
+    <a href="favorites.html">Избранное</a>
+  </nav>
+  <button id="themeToggle" class="theme-btn">☾</button>
+</header>
+
+<main class="container">
+  <section class="page-heading">
+    <span class="eyebrow">КОЛЛЕКЦИЯ BOOKVERSE</span>
+    <h1>Каталог <em>книг</em></h1>
+    <p>Выбирай жанр, подраздел и находи интересные произведения.</p>
+  </section>
+
+  <section class="catalog-tools">
+    <input id="searchInput" type="search" placeholder="Название книги или автор...">
+    <select id="genreSelect">
+      <option value="">Все жанры</option>
+    </select>
+    <select id="subgenreSelect">
+      <option value="">Все подразделы</option>
+    </select>
+  </section>
+
+  <div class="result-info" id="resultInfo">Загрузка каталога...</div>
+  <div id="bookGrid" class="book-grid"></div>
+  <button id="loadMore" class="main-btn load-more">Загрузить ещё</button>
+</main>
+
+<footer class="footer">
+  <a class="logo" href="index.html">Book<span>Verse</span></a>
+</footer>
+</body>
+</html>
