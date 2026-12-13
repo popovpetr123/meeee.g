@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Избранное — BookVerse</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="favorites">
+<header class="header">
+  <a class="logo" href="index.html">Book<span>Verse</span></a>
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="catalog.html">Каталог</a>
+    <a href="favorites.html">Избранное</a>
+  </nav>
+  <button id="themeToggle" class="theme-btn">☾</button>
+</header>
+
+<main class="container">
+  <section class="page-heading">
+    <span class="eyebrow">ТВОЯ КОЛЛЕКЦИЯ</span>
+    <h1>Избранные <em>книги</em></h1>
+    <p>Все произведения, которые ты сохранил.</p>
+  </section>
+  <div id="bookGrid" class="book-grid"></div>
+  <p id="emptyFavorites" class="empty-message"></p>
+</main>
+<footer class="footer">BookVerse</footer>
+</body>
+</html>
